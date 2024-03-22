@@ -92,13 +92,13 @@
     "world-map-geojson": "^1.0.2"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "CI=false && react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && CI=false && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "lint": "eslint --fix --ext .js,.jsx .",
     "json-serve": "node public/server.js",
-    "start-developer": "concurrently \"react-scripts start\" \"node public/server.js\""
+    "start-developer": "node init && concurrently \"react-scripts start\" \"node public/server.js\""
   },
   "eslintConfig": {
     "extends": [
